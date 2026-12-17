@@ -9,6 +9,10 @@
 为 ColorOS / OPlus 原生锁屏与 AOD 歌词页面提供完整时间轴、逐字高亮、翻译、样式与兼容
 增强。它不是悬浮窗；歌词界面仍由 SystemUI 绘制。
 
+### v5.2.1
+
+适配 ColorOS 17.0.2：系统界面插件重新混淆后，动态封面与锁屏歌词光晕随封面取色恢复工作；17.0.1 及更早的系统走与 5.2.0 相同的路径。修复 ColorOS 17 上酷我音乐沉浸卡片封面退回默认纯色，以及在锁屏卡片拖动进度后歌词消失、要暂停再继续才恢复的问题。启动日志保留每个 Hook 的安装记录。同期商店更新 11 个专属播放器 Provider，修复冷启动时偶发被系统插件包误判而整个 Provider 不生效。可直接覆盖升级。
+
 ### v5.2.0
 
 修复网易云音乐等播放器开启蓝牙/车载/状态栏歌词时被误判为切歌、导致锁屏歌词与动态封面每句中断的问题（先看 media ID 与时长，再看文字）。播放中的逐字小偏差会在几秒内平滑对齐，不再保持到暂停或切歌。Provider 确认无词时立即撤下锁屏歌词（包括系统自己的逐行歌词），调试日志不再输出歌词正文。同期商店更新通用播放器 Provider 1.1.7（按播放器的歌词偏移与单首微调、恢复自动获取、歌词加载提速）。可直接覆盖升级。
@@ -146,7 +150,7 @@ token 或私人媒体路径。
 
 ### 安装与升级
 
-1. 安装 `ColorOS-Live-Lyrics-Bridge-v5.2.0.apk`，Bridge 作用域只保留 `system` 与
+1. 安装 `ColorOS-Live-Lyrics-Bridge-v5.2.1.apk`，Bridge 作用域只保留 `system` 与
    `com.android.systemui`。
 2. 打开 Bridge，在“商店”中安装自己使用的 Provider；专属 Provider 可在卡片上申请作用域，
    在 LSPosed 中只勾选对应播放器；通用 Provider 在其设置 App 中选择目标播放器。
@@ -175,6 +179,10 @@ scope、复现步骤和脱敏日志。不要上传 token、cookie、完整私人
 Enhances the native ColorOS / OPlus lock-screen and AOD lyric page with complete timelines,
 word-by-word highlighting, translations, appearance controls, and compatibility handling. It is
 not a floating overlay; SystemUI still owns the lyric surface.
+
+### v5.2.1
+
+Adapts to ColorOS 17.0.2: after the SystemUI plugin was re-obfuscated, animated artwork and the cover-colored lock-screen lyric glow work again; ColorOS 17.0.1 and earlier take the same path as 5.2.0. Fixes, on ColorOS 17, the KuWo Music immersive card falling back to a plain default cover, and lyrics disappearing after a seek on the lock-screen card until pause and resume. Startup logs keep one install line per hook. Store updates in the same period: 11 dedicated player Providers, fixing a cold-start race where a system plugin package made the whole Provider unload. Update in place.
 
 ### v5.2.0
 
@@ -311,7 +319,7 @@ reproduction steps, never complete lyrics, cookies, tokens, or personal media pa
 
 ### Install and upgrade
 
-1. Install `ColorOS-Live-Lyrics-Bridge-v5.2.0.apk`; keep only `system` and
+1. Install `ColorOS-Live-Lyrics-Bridge-v5.2.1.apk`; keep only `system` and
    `com.android.systemui` in Bridge scope.
 2. Open the Bridge and install your Provider from the **Store**. A dedicated Provider can request its
    scope from its card (select only its player in LSPosed); Universal Provider selects target apps in its UI.
