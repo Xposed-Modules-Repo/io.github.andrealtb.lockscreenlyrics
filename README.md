@@ -9,6 +9,10 @@
 为 ColorOS / OPlus 原生锁屏与 AOD 歌词页面提供完整时间轴、逐字高亮、翻译、样式与兼容
 增强。它不是悬浮窗；歌词界面仍由 SystemUI 绘制。
 
+### v5.3.0
+
+新增“标题显示歌词”设置：流体云卡片、控制中心媒体面板、锁屏与通知栏卡片的标题，可以分别选择显示当前歌词，还是显示歌名和歌手。三个开关默认开启，升级后显示效果不变；控制中心的开关从下一首歌起生效，锁屏歌词页不受影响。无需更新 Provider。可直接覆盖升级。
+
 ### v5.2.2
 
 修复部分歌词行在锁屏上只占位置、不显示文字，例如开头的歌名和制作信息行、相隔很近的短句；中文、日文、韩语等逐字歌词的句中空格恢复显示。同期商店更新 11 个 Provider（10 个专属播放器与通用播放器 1.1.9），改为由同一份歌词生成原文、逐字和翻译。建议先更新 Bridge，再更新 Provider。可直接覆盖升级。
@@ -154,7 +158,7 @@ token 或私人媒体路径。
 
 ### 安装与升级
 
-1. 安装 `ColorOS-Live-Lyrics-Bridge-v5.2.2.apk`，Bridge 作用域只保留 `system` 与
+1. 安装 `ColorOS-Live-Lyrics-Bridge-v5.3.0.apk`，Bridge 作用域只保留 `system` 与
    `com.android.systemui`。
 2. 打开 Bridge，在“商店”中安装自己使用的 Provider；专属 Provider 可在卡片上申请作用域，
    在 LSPosed 中只勾选对应播放器；通用 Provider 在其设置 App 中选择目标播放器。
@@ -183,6 +187,10 @@ scope、复现步骤和脱敏日志。不要上传 token、cookie、完整私人
 Enhances the native ColorOS / OPlus lock-screen and AOD lyric page with complete timelines,
 word-by-word highlighting, translations, appearance controls, and compatibility handling. It is
 not a floating overlay; SystemUI still owns the lyric surface.
+
+### v5.3.0
+
+Adds "Lyrics in media titles": choose separately for the Fluid Cloud card, the Control Center media panel, and the lock screen and notification card whether the title shows the current lyric or the song and artist. All three switches are on by default, so nothing changes after the update. The Control Center switch takes effect from the next song; the lock screen lyrics page is not affected. No Provider update is needed. Update in place.
 
 ### v5.2.2
 
@@ -327,7 +335,7 @@ reproduction steps, never complete lyrics, cookies, tokens, or personal media pa
 
 ### Install and upgrade
 
-1. Install `ColorOS-Live-Lyrics-Bridge-v5.2.2.apk`; keep only `system` and
+1. Install `ColorOS-Live-Lyrics-Bridge-v5.3.0.apk`; keep only `system` and
    `com.android.systemui` in Bridge scope.
 2. Open the Bridge and install your Provider from the **Store**. A dedicated Provider can request its
    scope from its card (select only its player in LSPosed); Universal Provider selects target apps in its UI.
