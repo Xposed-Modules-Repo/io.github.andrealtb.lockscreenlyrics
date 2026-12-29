@@ -9,6 +9,10 @@
 为 ColorOS / OPlus 原生锁屏与 AOD 歌词页面提供完整时间轴、逐字高亮、翻译、样式与兼容
 增强。它不是悬浮窗；歌词界面仍由 SystemUI 绘制。
 
+### v5.2.2
+
+修复部分歌词行在锁屏上只占位置、不显示文字，例如开头的歌名和制作信息行、相隔很近的短句；中文、日文、韩语等逐字歌词的句中空格恢复显示。同期商店更新 11 个 Provider（10 个专属播放器与通用播放器 1.1.9），改为由同一份歌词生成原文、逐字和翻译。建议先更新 Bridge，再更新 Provider。可直接覆盖升级。
+
 ### v5.2.1
 
 适配 ColorOS 17.0.2：系统界面插件重新混淆后，动态封面与锁屏歌词光晕随封面取色恢复工作；17.0.1 及更早的系统走与 5.2.0 相同的路径。修复 ColorOS 17 上酷我音乐沉浸卡片封面退回默认纯色，以及在锁屏卡片拖动进度后歌词消失、要暂停再继续才恢复的问题。启动日志保留每个 Hook 的安装记录。同期商店更新 11 个专属播放器 Provider，修复冷启动时偶发被系统插件包误判而整个 Provider 不生效。可直接覆盖升级。
@@ -150,7 +154,7 @@ token 或私人媒体路径。
 
 ### 安装与升级
 
-1. 安装 `ColorOS-Live-Lyrics-Bridge-v5.2.1.apk`，Bridge 作用域只保留 `system` 与
+1. 安装 `ColorOS-Live-Lyrics-Bridge-v5.2.2.apk`，Bridge 作用域只保留 `system` 与
    `com.android.systemui`。
 2. 打开 Bridge，在“商店”中安装自己使用的 Provider；专属 Provider 可在卡片上申请作用域，
    在 LSPosed 中只勾选对应播放器；通用 Provider 在其设置 App 中选择目标播放器。
@@ -179,6 +183,10 @@ scope、复现步骤和脱敏日志。不要上传 token、cookie、完整私人
 Enhances the native ColorOS / OPlus lock-screen and AOD lyric page with complete timelines,
 word-by-word highlighting, translations, appearance controls, and compatibility handling. It is
 not a floating overlay; SystemUI still owns the lyric surface.
+
+### v5.2.2
+
+Fixes some lyric rows that took up space on the lock screen but showed no text, such as title and credit rows at the start and short rows close together, and brings back missing spaces inside word-by-word rows, for example in Chinese, Japanese and Korean lyrics. Store updates in the same period: 11 Providers (10 dedicated player Providers and Universal Player Provider 1.1.9) now build the lyric, word timing and translation from one source. Update Bridge first, then the Providers. Update in place.
 
 ### v5.2.1
 
@@ -319,7 +327,7 @@ reproduction steps, never complete lyrics, cookies, tokens, or personal media pa
 
 ### Install and upgrade
 
-1. Install `ColorOS-Live-Lyrics-Bridge-v5.2.1.apk`; keep only `system` and
+1. Install `ColorOS-Live-Lyrics-Bridge-v5.2.2.apk`; keep only `system` and
    `com.android.systemui` in Bridge scope.
 2. Open the Bridge and install your Provider from the **Store**. A dedicated Provider can request its
    scope from its card (select only its player in LSPosed); Universal Provider selects target apps in its UI.
